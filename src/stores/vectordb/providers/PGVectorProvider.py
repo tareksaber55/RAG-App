@@ -1,7 +1,4 @@
-from calendar import c
-from curses import meta
 import json
-from tkinter import NO
 
 from ..VectorDBInterface import VectorDBInterface
 from ..VectorDBEnum import (PgVectorDistanceMethodEnums,
